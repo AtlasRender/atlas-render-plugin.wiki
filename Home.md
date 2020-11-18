@@ -32,7 +32,7 @@ This library is designed to allow users use ___render plugin___ mechanism of __A
   * [StringField](./StringField)
   * [BooleanField](./BooleanField)
 * Entities
-  * [PluginSetting]()
+  * [PluginSetting](./PluginSetting)
   * [PluginSettingsSpec]()
   * [SettingsPayload]()
 * Errors
